@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.10)
+
+project(PTHREADPOOL)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+include_directories(${PROJECT_SOURCE_DIR}/include)
+
+aux_source_directory(${PROJECT_SOURCE_DIR}/src SRC_LIST)
+
+
+add_executable(app ${SRC_LIST})
